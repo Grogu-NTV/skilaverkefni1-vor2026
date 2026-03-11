@@ -1,0 +1,1 @@
+# skilaverkefni1-vor2026
